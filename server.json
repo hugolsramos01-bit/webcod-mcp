@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "br.com.webcod/webcod",
+  "title": "WebCod",
+  "description": "Manage restaurant menus, photos, visual previews, schedules, orders, and reservations via MCP.",
+  "version": "0.1.0",
+  "websiteUrl": "https://www.webcod.com.br",
+  "repository": {
+    "url": "https://github.com/hugolsramos01-bit/webcod-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://www.webcod.com.br/images/dashboard-icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    },
+    {
+      "src": "https://www.webcod.com.br/images/dashboard-icon-192.png",
+      "mimeType": "image/png",
+      "sizes": ["192x192"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.webcod.com.br/mcp"
+    }
+  ]
+}
